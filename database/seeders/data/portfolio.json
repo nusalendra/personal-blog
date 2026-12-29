@@ -1,0 +1,518 @@
+{
+  "profile": {
+    "name": "Nusa",
+    "fullName": "Nusalendra Putra Restu Bumi",
+    "role": "Software Engineer",
+    "focus": "Web apps",
+    "availability": "Open to freelance web projects",
+    "contactUrl": "https://www.linkedin.com/in/nusalendra-putra-restu-bumi-95b06225a/",
+    "contactLabel": "Terhubung lewat LinkedIn",
+    "introduction": "Saya seorang software engineer dengan pengalaman 2 tahun dalam pengembangan aplikasi web. Saya senang mewujudkan ide menjadi solusi digital yang andal, sambil terus mengasah kemampuan saya dalam pengembangan web.",
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "Inertia",
+      "Laravel"
+    ],
+    "about": [
+      "Saya Nusalendra Putra Restu Bumi, biasa dipanggil Nusa. Saya seorang software engineer dengan pengalaman 2 tahun dalam pengembangan aplikasi web dan mobile menggunakan React Native, TypeScript, Inertia, dan Laravel."
+    ],
+    "education": {
+      "institution": "Universitas 17 Agustus 1945 Surabaya",
+      "degree": "Sarjana Teknik Informatika",
+      "period": "2020 — 2024"
+    },
+    "siteName": "nusalendra.id",
+    "footerText": "Portfolio by Nusalendra.",
+    "enthusiasm": "IT Enthusiast",
+    "shortAvailability": "Freelance",
+    "resumeUrl": "https://drive.google.com/drive/folders/1ldn_pGXypm1oOU-4R_Kl6ZFvF46ZsaKu",
+    "portrait": "/images/nusa-geometric-portrait.png",
+    "banners": {
+      "projects": "/images/projects-minimalist-workspace.png",
+      "blog": "/images/blog-minimalist-workspace.png",
+      "talks": "/images/talks-sharing-workspace.png"
+    },
+    "socialLinks": [
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/nusalendra-putra-restu-bumi-95b06225a/",
+        "icon": "linkedin"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/nusalendra/",
+        "icon": "instagram"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/nusalendra",
+        "icon": "github"
+      }
+    ]
+  },
+  "experiences": [
+    {
+      "id": "jagoan-hosting",
+      "title": "Jagoan Hosting",
+      "company": "PT. Jagoan Hosting Indonesia",
+      "logo": "/images/companies/jagoan-hosting.jpeg",
+      "location": "Malang, Indonesia",
+      "isCurrent": true,
+      "positions": [
+        {
+          "role": "Full Stack Programmer",
+          "employment": "",
+          "period": "Mar 2025 — sekarang",
+          "description": "Melanjutkan peran sebagai Full Stack Programmer setelah menyelesaikan program intern di Jagoan Hosting. Berkontribusi dalam pengembangan dan pemeliharaan aplikasi web bersama tim.",
+          "highlights": []
+        },
+        {
+          "role": "Apprentice Full Stack Programmer",
+          "employment": "",
+          "period": "Nov 2024 — Mar 2025",
+          "description": "Menjalani program intern di Jagoan Hosting sebagai Apprentice Full Stack Programmer pada November 2024–Maret 2025. Setelah menyelesaikan program, melanjutkan sebagai Full Stack Programmer di perusahaan yang sama.",
+          "highlights": []
+        }
+      ]
+    },
+    {
+      "id": "sushi-key",
+      "title": "Sushi Key",
+      "company": "UMKM",
+      "logo": "/images/companies/sushi-key.jpeg",
+      "location": "Bali, Indonesia",
+      "isCurrent": false,
+      "positions": [
+        {
+          "role": "Backend Developer",
+          "employment": "",
+          "period": "Jul — Sep 2024",
+          "description": "Menangani pengembangan backend Laravel untuk aplikasi mobile Sushi Key.",
+          "highlights": [
+            "Mengembangkan logika bisnis dan API untuk mendukung integrasi dengan aplikasi mobile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umdi",
+      "title": "PT UMDI",
+      "company": "PT Usaha Mulia Digital Indonesia",
+      "logo": "/images/companies/umdi.jpeg",
+      "location": "Jakarta, Indonesia",
+      "isCurrent": false,
+      "positions": [
+        {
+          "role": "Web Developer",
+          "employment": "",
+          "period": "Feb — Des 2023",
+          "description": "Mengembangkan sistem rekrutmen calon karyawan.",
+          "highlights": [
+            "Menerapkan metode Simple Additive Weighting (SAW) untuk perhitungan skor pelamar.",
+            "Mengerjakan lowongan pekerjaan, tes potensi akademik, dan peninjauan jawaban pelamar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inkindo",
+      "title": "PT INKINDO",
+      "company": "Ikatan Nasional Konsultan Indonesia",
+      "logo": "/images/companies/inkindo.png",
+      "location": "Bogor, Indonesia",
+      "isCurrent": false,
+      "positions": [
+        {
+          "role": "Web Developer",
+          "employment": "Internship",
+          "period": "Apr — Sep 2023",
+          "description": "Mengembangkan sistem pelatihan internal berdasarkan desain Figma.",
+          "highlights": [
+            "Mengerjakan manajemen pelatihan, dashboard, dan presensi harian.",
+            "Membangun post-test dan penerbitan sertifikat otomatis setelah pelatihan."
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "sushi-key",
+      "name": "Sushi Key",
+      "initials": "SK",
+      "category": "Mobile app",
+      "role": "Backend Developer",
+      "period": "Jul — Sep 2024",
+      "description": "Mengembangkan backend aplikasi mobile point of sale untuk UMKM Sushi Key menggunakan Laravel, mencakup logika bisnis, pengujian endpoint API dengan Postman, dan deployment untuk integrasi dengan frontend mobile.",
+      "stack": [
+        "Laravel",
+        "REST API",
+        "Postman"
+      ],
+      "year": "2024",
+      "theme": "olive",
+      "challenge": "Menyediakan backend untuk aplikasi mobile point of sale berdasarkan desain UI Figma.",
+      "highlights": [
+        "Logika bisnis aplikasi point of sale.",
+        "Pengujian endpoint dan deployment API."
+      ]
+    },
+    {
+      "id": "bank-sampah",
+      "name": "Mobile App Bank Sampah",
+      "initials": "BS",
+      "category": "Mobile app",
+      "role": "Backend Developer",
+      "period": "Mar — Mei 2024",
+      "description": "Mengembangkan backend Laravel untuk aplikasi mobile bank sampah, mencakup logika bisnis, pengujian endpoint API dengan Postman, dan deployment untuk integrasi dengan aplikasi mobile.",
+      "stack": [
+        "Laravel",
+        "REST API",
+        "Postman"
+      ],
+      "year": "2024",
+      "theme": "blue",
+      "challenge": "Membangun layanan backend untuk aplikasi mobile bank sampah sesuai desain UI Figma.",
+      "highlights": [
+        "Pengembangan logika bisnis dan API Laravel.",
+        "Pengujian endpoint dan deployment API."
+      ]
+    },
+    {
+      "id": "fana-store",
+      "name": "Fana Store",
+      "initials": "FS",
+      "category": "Web application",
+      "role": "Web Developer",
+      "period": "Mar — Apr 2024",
+      "description": "Berkontribusi membangun website e-commerce responsif sebagai final project Bootcamp Sanbercode. Mengerjakan autentikasi JWT, lupa password, manajemen pengguna dan customer, keranjang, integrasi email, serta notifikasi pembelian. Menggunakan Supabase untuk database dan Vercel untuk deployment.",
+      "stack": [
+        "Next.js",
+        "Laravel",
+        "Supabase",
+        "Vercel"
+      ],
+      "year": "2024",
+      "theme": "clay",
+      "challenge": "Berkontribusi membangun website e-commerce menggunakan Next.js dan Laravel bersama tim bootcamp.",
+      "highlights": [
+        "Autentikasi JWT dan manajemen pengguna.",
+        "Keranjang belanja, integrasi email, dan notifikasi pembelian.",
+        "Database Supabase dan deployment Vercel."
+      ]
+    },
+    {
+      "id": "inventaris-kgpm",
+      "name": "Inventaris Gereja KGPM",
+      "initials": "KG",
+      "category": "Web application",
+      "role": "Laravel Web Developer",
+      "period": "Feb — Apr 2024",
+      "description": "Membangun aplikasi inventaris gereja menggunakan Laravel, mencakup pengelolaan barang, pembatasan peminjaman harian, dashboard, login dan registrasi, lupa password, serta integrasi dan notifikasi email.",
+      "stack": [
+        "PHP",
+        "Laravel"
+      ],
+      "year": "2024",
+      "theme": "olive",
+      "challenge": "Membangun aplikasi inventaris gereja yang mencakup pengelolaan barang dan pembatasan peminjaman per hari.",
+      "highlights": [
+        "Manajemen inventaris dan batas peminjaman harian.",
+        "Dashboard, autentikasi, dan notifikasi email."
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "surabayadev-12th-anniversary",
+      "title": "Di balik SurabayaDev 12th Anniversary",
+      "excerpt": "Cerita dari SurabayaDev 12th Anniversary di UNTAG Surabaya, tempat teman-teman komunitas bertemu, berbagi pengalaman, dan berdiskusi tentang AI.",
+      "category": "Komunitas",
+      "date": "27 Des 2026",
+      "readTime": "3 menit",
+      "isExample": false,
+      "cover": {
+        "src": "/images/blog/surabayadev-12th-peserta.jpeg",
+        "alt": "Foto bersama peserta dan pembicara SurabayaDev 12th Anniversary di auditorium UNTAG Surabaya",
+        "caption": "Bersama peserta dan pembicara SurabayaDev 12th Anniversary.",
+        "width": 1280,
+        "height": 853
+      },
+      "paragraphs": [
+        "Pada 12 Desember 2026, SurabayaDev merayakan ulang tahun ke-12 di Universitas 17 Agustus 1945 Surabaya. Acara tahunan ini menjadi kesempatan bagi teman-teman komunitas untuk bertemu, berbagi pengetahuan, dan berdiskusi tentang perkembangan teknologi.",
+        "Tahun ini saya ikut terlibat sebagai ketua pelaksana. Lewat tulisan ini, saya ingin menyimpan sedikit cerita tentang acaranya sekaligus dokumentasi bersama teman-teman yang ikut menjadi bagian di dalamnya."
+      ],
+      "sections": [
+        {
+          "title": "Membahas AI bersama para praktisi",
+          "paragraphs": [
+            "Mengangkat tema InnovateX: Building Solutions for the Future, acara ini menghadirkan tiga pembicara utama dan 12 pembicara dalam sesi paralel. AI menjadi salah satu fokus pembahasan, termasuk kaitannya dengan pekerjaan software engineer dan penerapannya dalam pengembangan solusi.",
+            "Eko Kurniawan K. membahas perbedaan antara menulis kode dan menjalankan peran software engineer di era agentic AI. Topik ini mengajak peserta melihat pekerjaan engineer secara lebih luas daripada sekadar menghasilkan kode.",
+            "Doni Rubiagatra membawa perspektif rekrutmen engineer di era AI: ketika akses terhadap AI semakin umum, kemampuan apa yang tetap dicari dalam seorang engineer?",
+            "Reza Lesmana membahas penggunaan AI agent, termasuk kapan pendekatan ini masuk akal dan kapan kita perlu mempertimbangkan pilihan lain. Ketiga topik tersebut memberi sudut pandang yang berbeda tentang AI, dari pekerjaan sehari-hari hingga keputusan teknis dan kebutuhan tim."
+          ]
+        },
+        {
+          "title": "Belajar lewat sesi paralel",
+          "paragraphs": [
+            "Selain sesi utama, ada 12 pembicara sesi paralel yang membahas topik seputar AI. Format ini memberi peserta pilihan untuk mengikuti pembahasan yang sesuai dengan minat mereka.",
+            "Bagi saya, pertemuan komunitas seperti ini juga menjadi ruang untuk saling mengenal. Materi dari pembicara bisa menjadi awal percakapan, lalu berlanjut menjadi diskusi dan pertukaran pengalaman dengan sesama peserta."
+          ]
+        },
+        {
+          "title": "Bersama tim pelaksana",
+          "paragraphs": [
+            "Sebagai ketua pelaksana, saya mendapat kesempatan untuk berkontribusi dari sisi penyelenggaraan. Acara ini merupakan hasil kerja bersama teman-teman panitia, pembicara, pihak kampus, sponsor, dan komunitas yang ikut mendukung.",
+            "Terima kasih kepada semua yang sudah meluangkan waktu dan tenaga untuk SurabayaDev 12th Anniversary. Senang bisa menjadi bagian dari kegiatan ini bersama teman-teman. Foto-foto di bawah menjadi catatan kecil dari kebersamaan kami tahun ini."
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "src": "/images/blog/surabayadev-12th-tim-panitia.jpeg",
+          "alt": "Dokumentasi tim panitia SurabayaDev 12th Anniversary di UNTAG Surabaya",
+          "caption": "Bersama teman-teman panitia",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "src": "/images/blog/surabayadev-12th-panitia-bersama.jpeg",
+          "alt": "Momen santai bersama tim panitia SurabayaDev 12th Anniversary",
+          "caption": "Momen bersama tim panitia",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "src": "/images/blog/surabayadev-12th-dokumentasi-panitia.jpeg",
+          "alt": "Foto bersama panitia dan rekan komunitas dalam kegiatan SurabayaDev 12th Anniversary",
+          "caption": "Dokumentasi bersama panitia dan rekan komunitas",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "src": "/images/blog/surabayadev-12th-sertifikat-ketua.png",
+          "alt": "Sertifikat apresiasi Nusalendra Putra Restu Bumi sebagai ketua pelaksana SurabayaDev 12th Anniversary pada 12 Desember 2026",
+          "caption": "Apresiasi sebagai ketua pelaksana",
+          "width": 2526,
+          "height": 1785
+        }
+      ],
+      "sourceUrl": "https://www.instagram.com/p/DgxBfBdEzjU/?img_index=1"
+    },
+    {
+      "id": "aplikasi-yang-sederhana",
+      "title": "Membuat aplikasi sederhana ternyata tidak sesederhana itu",
+      "excerpt": "Tentang memilih apa yang perlu dibuat, dan berdamai dengan yang belum perlu.",
+      "category": "Catatan",
+      "date": "18 Des 2026",
+      "readTime": "2 menit",
+      "isExample": true,
+      "paragraphs": [
+        "Setiap kali memulai proyek kecil, saya selalu punya daftar fitur yang panjang. Ada pencarian, notifikasi, mode gelap, dan mungkin satu dashboard lagi. Padahal kebutuhan awalnya hanya satu: menyimpan sesuatu agar bisa ditemukan kembali.",
+        "Bagian yang sulit justru menentukan batasnya. Fitur yang berguna belum tentu perlu ada pada versi pertama. Saya mulai menulis satu kalimat tentang apa yang ingin diselesaikan, lalu menguji setiap ide terhadap kalimat itu.",
+        "Kalau sebuah fitur tidak membantu alur utama, saya taruh di catatan lain. Bukan dibuang, hanya diberi kesempatan untuk menunggu. Sering kali, beberapa minggu kemudian, fitur itu ternyata tidak lagi terasa penting.",
+        "Sederhana bukan berarti sedikit usaha. Kadang ia adalah hasil dari banyak keputusan kecil yang tidak terlihat di layar. Versi yang selesai, bisa dipakai, dan mudah dipahami terasa lebih berharga daripada rencana besar yang terus bertambah."
+      ]
+    },
+    {
+      "id": "laravel-dan-react",
+      "title": "Satu proyek, dua dunia: Laravel dan React lewat Inertia",
+      "excerpt": "Menyambungkan backend dan antarmuka tanpa membuat keduanya terasa berjauhan.",
+      "category": "Engineering",
+      "date": "10 Des 2026",
+      "readTime": "2 menit",
+      "isExample": true,
+      "paragraphs": [
+        "Saya suka cara Laravel mengatur request, validasi, dan akses data. Di sisi lain, React nyaman untuk membangun interaksi yang lebih hidup. Pertanyaannya: apakah keduanya harus selalu dipisahkan menjadi dua aplikasi?",
+        "Inertia memberi pilihan yang menarik. Route tetap tinggal di Laravel, sementara halaman dirender sebagai komponen React. Data dikirim sebagai props, sehingga alur dari request menuju tampilan masih mudah ditelusuri.",
+        "Buat saya, keuntungan utamanya adalah konteks. Ketika sebuah form bermasalah, saya bisa mengikuti jalurnya dari komponen, ke validasi, lalu kembali ke pesan error. Tidak semua perubahan perlu dimulai dengan merancang endpoint baru.",
+        "Pendekatan ini tentu bukan jawaban untuk semua proyek. Namun untuk aplikasi web yang dikerjakan dalam satu codebase, rasanya menyenangkan ketika backend dan antarmuka bisa berkembang bersama."
+      ]
+    },
+    {
+      "id": "detail-antarmuka",
+      "title": "Detail kecil yang membuat antarmuka terasa lebih baik",
+      "excerpt": "Label yang jelas, ruang kosong, dan tombol yang tahu kapan harus menunggu.",
+      "category": "Design",
+      "date": "28 Nov 2026",
+      "readTime": "2 menit",
+      "isExample": true,
+      "paragraphs": [
+        "Tidak semua perbaikan antarmuka membutuhkan desain ulang. Kadang cukup mengganti label “Submit” menjadi “Simpan perubahan”, agar orang tidak perlu menebak apa yang akan terjadi.",
+        "Ruang kosong juga punya pekerjaan. Ia memisahkan bagian yang tidak berhubungan dan mendekatkan informasi yang saling menjelaskan. Jarak yang konsisten membuat halaman lebih mudah dipindai tanpa banyak garis pembatas.",
+        "Saya juga belajar memperhatikan keadaan di antara dua aksi: saat data sedang dimuat, saat pencarian belum menemukan hasil, atau saat koneksi gagal. Di situlah antarmuka seharusnya membantu, bukan mendadak diam.",
+        "Detail-detail ini jarang menjadi bagian paling mencolok dalam presentasi. Namun saat dipakai setiap hari, justru hal kecil itulah yang membuat sebuah aplikasi terasa nyaman."
+      ]
+    },
+    {
+      "id": "belajar-dengan-membangun",
+      "title": "Belajar lewat proyek kecil yang benar-benar selesai",
+      "excerpt": "Tidak harus baru, tidak harus besar. Cukup ada sesuatu yang ingin dicoba.",
+      "category": "Catatan",
+      "date": "14 Nov 2026",
+      "readTime": "2 menit",
+      "isExample": true,
+      "paragraphs": [
+        "Ada perbedaan antara mengikuti tutorial sampai akhir dan menyelesaikan proyek sendiri. Di proyek sendiri, keputusan kecil yang biasanya sudah disiapkan tiba-tiba menjadi pertanyaan terbuka.",
+        "Apa yang ditampilkan ketika datanya kosong? Bagaimana kalau judulnya terlalu panjang? Apakah tombol ini masih nyaman dipakai di ponsel? Pertanyaan seperti itu memaksa saya memahami alasan di balik kode.",
+        "Saya mencoba menjaga lingkup proyek tetap kecil. Satu masalah, beberapa layar, dan satu hal baru untuk dipelajari. Dengan begitu, masih ada tenaga untuk merapikan bagian terakhir yang sering terlewat.",
+        "Proyek kecil yang selesai juga menjadi catatan belajar yang konkret. Ia bisa dibuka kembali, diperbaiki, atau bahkan dibangun ulang setelah cara berpikir kita berubah."
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "id": "programmers-journey-2026",
+      "title": "Programmer’s Journey",
+      "event": "Kunjungan industri bersama Jagoan Hosting",
+      "format": "Sharing session & praktik",
+      "date": "20 November 2026",
+      "dateTime": "2026-11-20",
+      "location": "",
+      "paragraphs": [
+        "Dalam kegiatan kunjungan industri bertema Programmer’s Journey, saya berbagi pengalaman bekerja sebagai programmer di Jagoan Hosting. Sesi ini membahas keseharian dan lingkup pekerjaan seorang programmer, serta pilihan jalur karier di bidang pengembangan software.",
+        "Selain berdiskusi, kami juga mencoba langsung proses deployment website ke hosting. Melalui praktik bersama, peserta dapat mengenal tahapan membawa website dari lingkungan pengembangan hingga bisa diakses secara online."
+      ],
+      "photos": [
+        {
+          "src": "/images/speaks/programmers-journey-praktik-deployment.jpeg",
+          "alt": "Pendampingan peserta saat praktik deployment website ke hosting dalam kegiatan Programmer’s Journey",
+          "caption": "Praktik deployment bersama peserta",
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "src": "/images/speaks/programmers-journey-foto-bersama.jpeg",
+          "alt": "Foto bersama peserta kunjungan industri Programmer’s Journey bersama Jagoan Hosting",
+          "caption": "Bersama peserta kunjungan industri",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/images/speaks/programmers-journey-penutupan.jpeg",
+          "alt": "Dokumentasi penutupan kegiatan kunjungan industri Programmer’s Journey",
+          "caption": "Penutupan kegiatan Programmer’s Journey",
+          "width": 1280,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "id": "exploraitio-2026",
+      "title": "ExplorAItion",
+      "event": "Digitalizing Heritage: From Cultural Tourism to AI Solution",
+      "format": "Sharing session",
+      "date": "14 Februari 2026",
+      "dateTime": "2026-02-14",
+      "location": "Sekolah Tinggi Multi Media (MMTC), Yogyakarta",
+      "paragraphs": [
+        "Dalam kegiatan ExplorAItion di Sekolah Tinggi Multi Media (MMTC), Yogyakarta, saya menjadi pemateri dari Jagoan Hosting dan membimbing peserta SMA, SMK, serta mahasiswa untuk belajar vibe coding melalui pembuatan aplikasi web selama 48 jam.",
+        "Setelah sesi pengembangan selesai, saya juga menjadi juri untuk menilai website yang telah dibuat peserta. Saya memberikan masukan tentang hasil karya mereka, mulai dari hal yang sudah berjalan baik hingga bagian yang masih bisa dikembangkan."
+      ],
+      "photos": [
+        {
+          "src": "/images/speaks/exploraitio-poster.jpeg",
+          "alt": "Poster ExplorAItion bertema Digitalizing Heritage: From Cultural Tourism to AI Solution, 14 Februari 2026 di MMTC Yogyakarta",
+          "caption": "Poster kegiatan ExplorAItion",
+          "width": 1148,
+          "height": 1435
+        },
+        {
+          "src": "/images/speaks/exploraitio-session.jpg",
+          "alt": "Sesi presentasi tentang production code di hadapan peserta ExplorAItion di MMTC Yogyakarta",
+          "caption": "Sesi berbagi di ExplorAItion",
+          "width": 3936,
+          "height": 2216
+        },
+        {
+          "src": "/images/speaks/exploraition-juara-1.jpeg",
+          "alt": "Foto bersama tim juara 1 pada kegiatan ExplorAItion",
+          "caption": "Foto bersama tim juara 1",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "/images/speaks/exploraition-juara-2.jpeg",
+          "alt": "Foto bersama tim juara 2 pada kegiatan ExplorAItion",
+          "caption": "Foto bersama tim juara 2",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "/images/speaks/exploraition-juara-3.jpeg",
+          "alt": "Foto bersama tim juara 3 pada kegiatan ExplorAItion",
+          "caption": "Foto bersama tim juara 3",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "himatifta-web-launch-class",
+      "title": "Web Launch Class",
+      "event": "Jagoan Hosting × HIMATIFTA UNTAG Surabaya",
+      "format": "Workshop",
+      "date": "6 Desember 2025",
+      "dateTime": "2025-12-06",
+      "location": "Universitas 17 Agustus 1945 Surabaya",
+      "paragraphs": [
+        "Saya menjadi pemateri dalam Web Launch Class, workshop hasil kolaborasi Jagoan Hosting dan HIMATIFTA di Universitas 17 Agustus 1945 Surabaya yang diikuti oleh mahasiswa UNTAG Surabaya.",
+        "Dalam sesi ini, saya membahas proses deployment website ke lingkungan production, mulai dari persiapan hingga website dapat diakses secara online. Materi ini membantu peserta memahami langkah berikutnya setelah pengembangan, yaitu membawa website yang mereka buat agar bisa digunakan oleh pengguna."
+      ],
+      "photos": [
+        {
+          "src": "/images/speaks/himatifta-web-launch-class-poster.png",
+          "alt": "Poster workshop Web Launch Class bersama Jagoan Hosting dan HIMATIFTA UNTAG Surabaya, 6 Desember 2025",
+          "caption": "Poster Web Launch Class",
+          "width": 1418,
+          "height": 2000
+        },
+        {
+          "src": "/images/speaks/himatifta-web-launch-class-materi.jpeg",
+          "alt": "Penyampaian materi deployment website dalam Web Launch Class di UNTAG Surabaya",
+          "caption": "Sesi materi deployment website",
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "src": "/images/speaks/himatifta-web-launch-class-peserta.jpeg",
+          "alt": "Foto bersama peserta dan panitia Web Launch Class di UNTAG Surabaya",
+          "caption": "Bersama peserta dan panitia",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    {
+      "id": "kunjungan-industri-smkn-10-surabaya",
+      "title": "Kunjungan industri SMKN 10 Surabaya",
+      "event": "Bersama Jagoan Hosting",
+      "format": "Sharing session",
+      "date": "Oktober 2025",
+      "dateTime": "2025-10",
+      "location": "",
+      "paragraphs": [
+        "Pada Oktober 2025, saya berkesempatan berbagi dengan siswa jurusan Rekayasa Perangkat Lunak (RPL) SMKN 10 Surabaya dalam kegiatan kunjungan industri bersama Jagoan Hosting.",
+        "Kami membahas perjalanan karier di dunia tech, tech stack yang digunakan di industri, serta persiapan untuk mulai berkarier di bidang ini.",
+        "Karena sehari-hari lebih sering bekerja di balik layar, sesi ini juga menjadi kesempatan untuk melatih public speaking. Masih ada rasa grogi, tetapi senang bisa berdiskusi langsung dengan teman-teman. Semoga obrolan ini bisa menjadi tambahan bekal untuk langkah mereka selanjutnya."
+      ],
+      "photos": [
+        {
+          "src": "/images/speaks/smkn-10-surabaya-sharing.jpeg",
+          "alt": "Nusa berbicara menggunakan mikrofon pada kunjungan industri SMKN 10 Surabaya bersama Jagoan Hosting",
+          "caption": "Berbagi tentang karier di dunia tech",
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "src": "/images/speaks/smkn-10-surabaya-discussion.jpeg",
+          "alt": "Nusa berdiskusi dengan siswa RPL SMKN 10 Surabaya setelah sesi berbagi",
+          "caption": "Diskusi bersama teman-teman RPL",
+          "width": 480,
+          "height": 853
+        }
+      ]
+    }
+  ]
+}
